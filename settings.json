@@ -3,14 +3,14 @@
   "bot-account": {
     "username": "IRS",
     "password": "",
-    "type": "online"
+    "type": "false"
   },
   "server": {
     "ip": "IRS1.aternos.me",
     "port":27351,
-    "version": "",f
+    "version": "1.21.10",
     "try-creative": false
-  },ff
+  },
   "position": {
     "enabled": true,
     "x": 0,
@@ -72,7 +72,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "https://discord.com/api/webhooks/1496119927957098509/Vy6-6ZhKQRFqnIeuG7vzSP93jtQFLzLuz5kfej3-Eiehjro4bs1p7Cl9QuCR_xDBV1Hk",
+    "webhookUrl": "",
     "events": {
       "connect": true,
       "disconnect": true,
