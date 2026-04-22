@@ -2,8 +2,8 @@
   "name": "AFK Bot",
   "bot-account": {
     "username": "IRS",
-    "password": "",dffdf
-    "type": "offline"
+    "password": "",
+    "type": "online"
   },
   "server": {
     "ip": "IRS1.aternos.me",
@@ -27,13 +27,11 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
-      "repeat": true,
+      "enabled": false,
+      "repeat": false,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        
       ]
     },
     "chat-log": true,
@@ -74,7 +72,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1496119927957098509/Vy6-6ZhKQRFqnIeuG7vzSP93jtQFLzLuz5kfej3-Eiehjro4bs1p7Cl9QuCR_xDBV1Hk",
     "events": {
       "connect": true,
       "disconnect": true,
