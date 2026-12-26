@@ -6,8 +6,8 @@
     "type": "false"
   },
   "server": {
-    "ip": "IRS1.aternos.me",
-    "port":27351,
+    "ip": "InselRealPF.aternos.me",
+    "port":21579,
     "version": "1.21.10",
     "try-creative": false
   },
